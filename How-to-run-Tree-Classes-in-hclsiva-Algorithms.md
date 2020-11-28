@@ -1,12 +1,7 @@
 # Procedure to run Tree related algorthims
 javac -encoding utf8  InOrderTraversalIterative.java
 
-java -Dfile.encoding=UTF8 InOrderTraversalIterative
-            4
-      ┌─────┴─────┐
-      2           6
-   ┌──┴──┐     ┌──┴──┐
-   1     3     5     7
+java -Dfile.encoding=UTF8 InOrderTraversalIterative           
 
 In order traversal Iterative Procedure for the above tree
 
